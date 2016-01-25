@@ -1,7 +1,5 @@
 ## Introduction
 
-The DCSUPP Wiki is used to save documentation, version updates, work logs and plans in a centralized location for all developers. The wiki should not be used to store passwords or any other sensitive information.
+The DCSUPP Wiki is used to centralization documentation, version updates, work logs and future plans in a centralized location for all developers. The wiki should not be used to store password or any other sensitive information as its contents are publicly accessible.
 
-### Table of Contents
-#### 1. Heroku SandBox Deployment
-
+### 1. Steps for Deploying New Site Iterations
