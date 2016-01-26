@@ -21,3 +21,11 @@ $scope.edit =
     input_number: null
     input_date: new Date()
 ```
+
+The scope variables used in this project could be a Single Object or a List of Objects that may be populated through AJAX requests or is created through user input directly in the controller. Please place all scope variables at the top of the page with the following documentation:
+
+```javascript
+// SINGLE OBJECT or LIST: [Description of the Object]: AJAX Populated or Angular Construct or ng-[input_method] populated
+```
+
+The third part tells the user how the object is created. AJAX populated means the scope variable is used to store AJAX data. Ng-input means the object is created by the user input into a ng-input form. Angular Construct is used to designate intermediate angular variable created by functions.
