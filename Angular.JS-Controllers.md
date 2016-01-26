@@ -1,3 +1,9 @@
 The structure of the an Angular.JS Controller is setup as such:
 
-`angular.module('dcsupp').controller 'AttributeSubCategoryCtrl'`
+### 1. Function Declaration
+
+`angular.module('dcsupp').controller 'newctrl',
+    ['$scope','$stateParams', 
+    ($scope, $stateParams) ->
+`
+
