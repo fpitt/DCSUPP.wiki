@@ -66,6 +66,7 @@ Helper Functions are functions called by Scope Functions or Initialization Funct
 Initialization Functions are functions called when the directive is first initialized. To avoid Race conditions, please put a number beside Initialization Function to indicate which order the function should be called.
 
 ```javascript
+# --- Initialization ---
 $scope.getCategory()
 ```
 
