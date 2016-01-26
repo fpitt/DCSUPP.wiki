@@ -4,11 +4,11 @@ The DCSUPP Wiki is used to centralization documentation, version updates, work l
 
 The home page summarizes each individual wiki page. Please Refer to the specific pages listed for the full information.
 
-#### 1. Deploy New Site Iteration
+#### 1.Deployment
 
 The DCSUPP deployment site is hosted on a CDF server that is not directly accessible to DCSUPP developers. To ensure we do not deploy a version that is incompatible with the hosting environment.
 
-#### 2. Angular.JS Controller Declaration
+#### 2. Angular.JS Controllers
 
 Each Angular.JS controller has several $scope variables and scope functions. We have standardized the way we organize and document each variable and function to ensure that other developers can easily understand the code.
 
