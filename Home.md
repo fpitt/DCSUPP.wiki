@@ -2,7 +2,7 @@
 
 The DCSUPP Wiki is used to centralization documentation, version updates, work logs and future plans in a centralized location for all developers. The wiki should not be used to store password or any other sensitive information as its contents are publicly accessible.
 
-The home page summarizes each individual wiki page. Please Refer to the specific pages listed for the full information.
+The home page summarizes each individual wiki page. Please refer to the specific pages listed for the full information.
 
 #### 1.Deployment
 
