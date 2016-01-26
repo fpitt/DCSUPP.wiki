@@ -12,11 +12,11 @@ The header of the file is used for controller declaration. Please declare all de
 ### 2. Scope Variable Declaration
 
 ```javascript
-#   SINGLE OBJECT: Selected Category: AJAX populated
+//   SINGLE OBJECT: Selected Category: AJAX populated
 $scope.attribute_subcategory = []
-#   LIST: Merge List of $scope.subcategories and $scope.attribute_subcategory: Angular Construct
+//   LIST: Merge List of $scope.subcategories and $scope.attribute_subcategory: Angular Construct
 $scope.merged_category = []
-#   MODEL: ng-input model used by users to input describe attributes: ng-input populated
+//   MODEL: ng-input model used by users to input describe attributes: ng-input populated
 $scope.edit =
     input_number: null
     input_date: new Date()
