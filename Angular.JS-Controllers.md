@@ -7,3 +7,4 @@ angular.module('dcsupp').controller('newctrl',
     ['$scope','$stateParams', ($scope, $stateParams) ->
 ```
 
+The header of the file is used for controller declaration. *** It is important that we follow the Inline Array Notation for any Angular.JS declarations. 
