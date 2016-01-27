@@ -37,7 +37,6 @@ This section of the Wiki is meant to be updated on a regular bases. All known bu
 The DCSUPP is an academic project. We have presented a poster about DCSUPP in September 2015 and the current poster is posted outside Professor Pitt's Office. Here is the link to the PDF (Print Version) and the PowerPoint file for future developers to extend or use as a starting point.
 
 [DCSUPP Poster PDF](https://www.dropbox.com/s/tt82a2i36kbq7oo/DCSUPP%20Poster.pdf?dl=0)
-
 [DCSUPP Poster pptx](https://www.dropbox.com/s/mrl1cod2gzst8x8/DCSUPP%20Poster.pptx?dl=0)
 
 *Use the PDF version to print the poster
