@@ -7,4 +7,7 @@ http://warm-sea-1560.herokuapp.com
 ###### Student Accounts: 
 Type in any username and password (Do not conflict with the ones provided below).
 ###### Professor Accounts:
-
+1) Username: professor1, Password(Any Password)
+2) Username: professor2, Password(Any Password)
+###### Administrator Accounts:
+1) Username: admin, Password(Any Password)
