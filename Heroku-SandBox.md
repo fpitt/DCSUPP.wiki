@@ -1,0 +1,10 @@
+Heroku currently hosts a test version of this platform. This is used to demo to new users or to test changes to production code before pushing the new iteration online.
+
+### 1. Site Privileges
+
+[Link to the Site](http://warm-sea-1560.herokuapp.com)
+
+####### Student Accounts: 
+Type in any username and password (Do not conflict with the ones provided below).
+#######Professor Accounts:
+
