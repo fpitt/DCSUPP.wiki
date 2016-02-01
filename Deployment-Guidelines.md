@@ -1,3 +1,5 @@
+## Deployment Steps
+
 ### Phase 1 (Local)
 
 The DCSUPP portal is a functioning app that includes private information (such as UTOR information, grades etc. that should not be displayed publicly). Please do not push iterations with known bugs or security leaks for deployment. 
@@ -17,3 +19,5 @@ The DCSUPP portal is a functioning app that includes private information (such a
 5. Before asking CDF to push a new app version, please tag the version and record any changes. The development branch should be in sync with the remote version and the master branch is the current working version under development.
 
 6. Ask CDF to run the Angular.JS End-to-End test. Testing the app on deployment is extremely bothersome for all parties. (We need to ask the administrator to replicate the bug, then ask the CDF admin to provide the exact Active Record error)
+
+## CDF Deployment Instructions
