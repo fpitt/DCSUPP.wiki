@@ -16,11 +16,11 @@ Each Angular.JS controller has several $scope variables and scope functions. We 
 
 The Heroku Sandbox allows DCSUPP developers to test the DCSUPP in a deployment environment that is as close to the CDF deployment environment as possible. In addition, the Heroku Sandbox can allow developers to easily demo the product by creating fake accounts for new users.
 
-### 4. DCSUPP Code Summary
+### 4. Code Summary
 
 The Code Summary will provide an overview of all the project is setup, summarizing the Rails Backend Logic and the Angular.JS Frontend components.
 
-### 5. Known Bugs/ Features for Development
+### 5. Known Bugs + New Features
 
 This section will include the list of known bugs and features for future iterations.
 
