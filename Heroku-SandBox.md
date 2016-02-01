@@ -11,9 +11,4 @@ Heroku currently hosts a test version of this platform. This is used to demo to 
 | admin      | Administrator | [*Any Password] |
 | [*Any User Name] | Student     | [*Any Password] |
 
-<br>Note:</br> The heroku version of the site will promote the user with an HTTP simple auth login rather than with the UTOR ID and Password
-
-- [x] @mentions, #refs, [links](), **formatting**, and <del>tags</del> supported
-- [x] list syntax required (any unordered or ordered list supported)
-- [x] this is a complete item
-- [ ] this is an incomplete item
+**Note:** The heroku version of the site will promote the user with an HTTP simple auth login rather than with the UTOR ID and Password
