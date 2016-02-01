@@ -9,6 +9,6 @@ Heroku currently hosts a test version of this platform. This is used to demo to 
 | professor1 | Professor     | [*Any Password] |
 | professor2 | Professor     | [*Any Password] |
 | admin      | Administrator | [*Any Password] |
-| [*Any User Name] | Student     | [*Any Password] |
+| [**Any User Name**] | Student     | [*Any Password] |
 
 **Note:** The heroku version of the site will promote the user with an HTTP simple auth login rather than with the UTOR ID and Password
