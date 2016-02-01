@@ -4,7 +4,7 @@ The DCSUPP Wiki is used to centralization documentation, version updates, work l
 
 The bulletins summarizes each individual wiki page. Theses pages are not included to fill up space, but to save future developers time on issues that were previously solved. Please refer to the specific pages listed for the complete information.
 
-### 1. Deployment
+### 1. Deployment Guidelines 
 
 The DCSUPP deployment site is hosted on a CDF server that is not directly accessible to DCSUPP developers. To ensure we do not deploy a version that is incompatible with the hosting environment.
 
