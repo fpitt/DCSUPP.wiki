@@ -4,15 +4,9 @@ Heroku currently hosts a test version of this platform. This is used to demo to 
 
 ######Link: (http://warm-sea-1560.herokuapp.com)
 
-| Account Name        |            | Cool  |
-| ------------- |:-------------:| :-----:|
-| col 3 is      | right-aligned | $1600 |
-| col 2 is      | centered      |   $12 |
-| zebra stripes | are neat      |    $1 |
-###### Student Accounts: 
-Type in any username and password (Do not conflict with the ones provided below).
-###### Professor Accounts:
-1) Username: professor1, Password(Any Password) <br />
-2) Username: professor2, Password(Any Password) <br />
-###### Administrator Accounts:
-1) Username: admin, Password(Any Password)
+| User Name  | Account Type  | Password       |
+| ---------- | ------------- | -------------- |
+| professor1 | Professor     | [Any Password] |
+| professor2 | Professor     | [Any Password] |
+| admin      | Administrator | [Any Password] |
+| [Any User Name] | Student     | [Any Password] |
