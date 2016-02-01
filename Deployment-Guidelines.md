@@ -8,3 +8,12 @@ The DCSUPP portal is a functioning app that includes private information (such a
 
 3. Please run the Angular.JS End-to-End test case to ensure the new iteration does not break any of the older functionalities. (In addition, add some End-To-End test cases for new functionalities)
 
+### Phase 2 (Heroku)
+
+4. Test the local functionalities on the Heroku Environment. The Heroku environment is very similar to the CDF server. There are some functions that work properly in the development environment but breaks in the deployment environment. 
+
+### Phase 3 (CDF Deployment)
+
+5. Before asking CDF to push a new app version, please tag the version and record any changes. The development branch should be in sync with the remote version and the master branch is the current working version under development.
+
+6. Ask CDF to run the Angular.JS End-to-End test. Testing the app on deployment is extremely bothersome for all parties. (We need to ask the administrator to replicate the bug, then ask the CDF admin to provide the exact Active Record error)
