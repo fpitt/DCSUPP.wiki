@@ -6,7 +6,7 @@ Heroku currently hosts a test version of this platform. This is used to demo to 
 
 | User Name  | Account Type  | Password       |
 | ---------- | ------------- | -------------- |
-| professor1 | Professor     | [*Any Password] |
+| professor1 | Professor     | [*Any Password*] |
 | professor2 | Professor     | [*Any Password] |
 | admin      | Administrator | [*Any Password] |
 | [**Any User Name**] | Student     | [*Any Password] |
