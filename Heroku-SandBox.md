@@ -2,7 +2,7 @@ Heroku currently hosts a test version of this platform. This is used to demo to 
 
 ### 1. Site Privileges
 
-###### Link to Site: (http://warm-sea-1560.herokuapp.com)
+Link: (http://warm-sea-1560.herokuapp.com)
 ###### Student Accounts: 
 Type in any username and password (Do not conflict with the ones provided below).
 ###### Professor Accounts:
