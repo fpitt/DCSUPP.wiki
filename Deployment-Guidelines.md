@@ -21,3 +21,6 @@ The DCSUPP portal is a functioning app that includes private information (such a
 6. Ask CDF to run the Angular.JS End-to-End test. Testing the app on deployment is extremely bothersome for all parties. (We need to ask the administrator to replicate the bug, then ask the CDF admin to provide the exact Active Record error)
 
 ## CDF Deployment Instructions
+
+This part of the wiki should be written in collaboration with the CDF administrators. Please record all updates in emails to save both parities time.
+
