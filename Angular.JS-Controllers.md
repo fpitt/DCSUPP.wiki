@@ -55,12 +55,12 @@ Helper Functions are functions called by Scope Functions or Initialization Funct
 ```javascript
 # --- Get SubCategory --- (Initialization Function: 1)
 $scope.getCategory = ->
-   payload =
-      id: $stateParams.id
-   RequirementCategory.category(payload).success (data) ->
-      $scope.category = data
-      $scope.loadSubcategories($scope.category)
-   return
+    payload =
+        id: $stateParams.id
+    RequirementCategory.category(payload).success (data) ->
+        $scope.category = data
+        $scope.loadSubcategories($scope.category)
+    return
 ```
 
 Initialization Functions are functions called when the directive is first initialized. To avoid Race conditions, please put a number beside Initialization Function to indicate which order the function should be called.
