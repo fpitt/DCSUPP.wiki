@@ -22,9 +22,9 @@ The Code Summary will provide an overview of all the project is setup, summarizi
 
 ### 5. Known Bugs/ Features for Development
 
-This section of the Wiki is meant to be updated on a regular bases. All known bugs and features will be listed here (In addition to the issues tracker, but this section will be slightly more in depth. We could phase this section of the Wiki out because of possible redundancy with the issues tracker)
+This section will include the list of known bugs and features for future iterations.
 
-### 6. DCSUPP Poster (No Wiki Page)
+### 6. DCSUPP Poster 
 
 The DCSUPP is an academic project. We have presented a poster about DCSUPP in September 2015 and the current poster is posted outside Professor Pitt's Office. Here is the link to the PDF (Print Version) and the PowerPoint file for future developers to extend or use as a starting point.
 
