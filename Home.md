@@ -22,7 +22,7 @@ The Code Summary will provide an overview of all the project is setup, summarizi
 
 ### 5. Known Bugs + New Features
 
-This section will include the list of known bugs and features for future iterations.
+The list of Known Bugs and Features are listed in the Issues Tracker. Please update all discussions and progress under each issue and close each issue accordingly.
 
 ### 6. DCSUPP Poster 
 
